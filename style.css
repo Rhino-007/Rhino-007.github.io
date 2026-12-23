@@ -644,6 +644,10 @@ button {
   position: relative;
 }
 
+.timeline-item + .timeline-item {
+  margin-top: 22px;
+}
+
 .timeline-marker {
   position: absolute;
   left: -26px;
